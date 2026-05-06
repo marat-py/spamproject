@@ -134,7 +134,7 @@ demo_messages = [
     "URGENT: Your account has been compromised. Verify immediately",
     "Hey, we tried to contact you about your reward. Please reply ASAP",
     "Hey are you coming to class today?",
-    "Don't forget to submit the assignment before midnight",
+    "Don't forget to submit the assignment before midnightgi",
     "Can you grab food on your way back?",
     "free prize claim NOW NOW NOW!!!",
     "my account was hacked i will talk to you through email",
